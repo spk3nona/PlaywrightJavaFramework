@@ -1,0 +1,28 @@
+[
+  {
+    "titlePrefix": "Tech Training",
+    "description": "Ready to work",
+    "category": "Workshop",
+    "city": "Test City",
+    "venue": "Test Venue",
+    "dateTime": "2027-01-14T10:00",
+    "price": "13",
+    "totalSeats": "100",
+    "fullName":"Nona Test",
+    "email":"yohonita@gmail.com",
+    "phone": "9876543210"
+  },
+  {
+    "titlePrefix": "Tech Interview",
+    "description": "New Assignment",
+    "category": "Workshop",
+    "city": "Test City",
+    "venue": "Test Venue",
+    "dateTime": "2027-02-14T10:00",
+    "price": "0",
+    "totalSeats": "12",
+    "fullName":"Employee1",
+    "email":"Employee1@gmail.com",
+    "phone": "0000000000"
+  }
+]
